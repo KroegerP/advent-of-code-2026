@@ -1,7 +1,7 @@
 use std::{collections::HashMap, fmt::Error, fs::File, io::Read, println};
 
 pub fn read_sample() -> Result<HashMap<u64, usize>, Error> {
-    let mut sample = File::open("./src/input.txt").unwrap();
+    let mut sample = File::open("../sample.txt").unwrap();
     let mut data = String::new();
 
     let _ = sample.read_to_string(&mut data);
