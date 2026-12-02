@@ -1,7 +1,8 @@
 [package]
-name = "rust-deps"
+name = "day-01-deps"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+common = { version = "0.1.0", path = "../../common" }
 itertools = "0.15.0"
